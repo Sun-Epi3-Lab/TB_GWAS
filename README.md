@@ -25,3 +25,5 @@ Repository Structure:
 /Sensitivity3: Contains scripts for the Sensitivity Analysis #3.
 - Country-Specific Analyses: Individual GWAS runs are identified by the country name within the filename (e.g., TB_GWAS_Sensitivity3_SouthAfrica.R for the SouthAfrica analysis).
 - Meta-Analysis: Scripts aggregating data across all cohorts are labeled with the term meta.
+
+Information on countries included in each meta-analysis, phenotypic definitons across analyses, and number of individuals included in each phenotypic category can be found in Supplemental Tables S7a and S7b.
