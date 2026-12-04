@@ -1,0 +1,23 @@
+## TB GWAS - Mtb Infection - meta-analysis of Brazil, India, and South Africa
+
+metal
+
+GENOMICCONTROL ON
+AVERAGEFREQ ON
+SCHEME STDERR
+MARKER ID
+WEIGHT N
+ALLELE ALLELE0 ALLELE1
+FREQ FREQ
+EFFECT BETA
+STDERR SE
+PVAL P
+
+PROCESS GENESIS_TB_Brazil_Infection_Metal_input.txt
+PROCESS GENESIS_TB_India_Infection_Metal_input.txt
+PROCESS GENESIS_TB_SouthAfrica_Infection_Metal_input.txt
+
+OUTFILE META_GENESIS_TB_GWAS_Infection_ .tbl
+ANALYZE HETEROGENEITY
+
+QUIT

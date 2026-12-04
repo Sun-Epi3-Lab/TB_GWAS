@@ -1,0 +1,23 @@
+## TB GWAS - Sensitivity Analysis #4 - meta-analysis of Brazil, India, and South Africa
+
+metal
+
+GENOMICCONTROL ON
+AVERAGEFREQ ON
+SCHEME STDERR
+MARKER ID
+WEIGHT N
+ALLELE ALLELE0 ALLELE1
+FREQ FREQ
+EFFECT BETA
+STDERR SE
+PVAL P
+
+PROCESS GENESIS_TB_Brazil_Sens4_Metal_input.txt
+PROCESS GENESIS_TB_India_Sens4_Metal_input.txt
+PROCESS GENESIS_TB_SouthAfrica_Sens4_Metal_input.txt
+
+OUTFILE META_GENESIS_TB_GWAS_Sens4_ .tbl
+ANALYZE HETEROGENEITY
+
+QUIT
